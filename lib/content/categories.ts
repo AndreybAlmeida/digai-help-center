@@ -30,7 +30,7 @@ export const CATEGORY_DESCRIPTIONS: Record<CategorySlug, string> = {
   "gestao-de-vagas": "Crie vagas, gerencie candidatos, compartilhe links e acompanhe o pipeline.",
   "triagem-inteligente": "Triagens automatizadas com IA: perguntas, critérios e avaliação das respostas.",
   "hunting": "Encontre candidatos ativos e passivos com a busca global de Talent Intelligence.",
-  "integracoes": "Conecte Gupy, Greenhouse, LinkedIn, WhatsApp e outras ferramentas ao seu stack.",
+  "integracoes": "Conecte sua ATS, Greenhouse, LinkedIn, WhatsApp e outras ferramentas ao seu stack.",
   "api-tecnico": "API REST, webhooks, autenticação e integrações feitas via código.",
   "entrevista-inteligente": "Entrevistas por áudio no WhatsApp, perguntas personalizadas e avaliação com IA.",
   "ranking": "Ranking dinâmico, pesos por critério e comparação entre candidatos.",

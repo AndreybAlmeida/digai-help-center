@@ -268,15 +268,15 @@ Após identificar um candidato, clique em **Convidar para triagem** para enviar 
   // ─── INTEGRAÇÕES ─────────────────────────────────────────────────────────────
   {
     id: "art-07",
-    slug: "ativando-integracao-gupy",
-    title: "Ativando Integração com Gupy",
-    summary: "Conecte a DigAI ao Gupy para importar vagas e candidatos automaticamente, eliminando trabalho duplicado.",
+    slug: "ativando-integracao-ats",
+    title: "Ativando Integração com ATS",
+    summary: "Conecte a DigAI à sua ATS para importar vagas e candidatos automaticamente, eliminando trabalho duplicado.",
     category: "integracoes",
     contentType: "tutorial",
     difficulty: "intermediate",
     targetPersona: ["admin", "rh"],
-    keywords: ["gupy", "integração", "ats", "importar", "conectar"],
-    tags: ["integração", "gupy", "ats"],
+    keywords: ["integração", "ats", "importar", "conectar"],
+    tags: ["integração", "ats"],
     readTime: 8,
     priority: 9,
     updatedAt: "2026-03-01",
@@ -285,30 +285,30 @@ Após identificar um candidato, clique em **Convidar para triagem** para enviar 
     published: false,
     sourceUrl: "https://app.getdemo.com.br/d/37dd6e67-fc41-4ee5-8e1e-b3c0d67d2d6c",
     content: `
-## Integrando DigAI com Gupy
+## Integrando DigAI com sua ATS
 
 Sincronize vagas e candidatos automaticamente entre as duas plataformas.
 
 ### Pré-requisitos
 
-- Conta ativa no Gupy com permissão de admin
+- Conta ativa na ATS com permissão de admin
 - Acesso de admin na DigAI
 
 ### Configuração
 
 1. Acesse **Configurações → Integrações** na DigAI
-2. Localize o card **Gupy** e clique em **Conectar**
-3. Informe as credenciais de API do Gupy
+2. Localize o card da sua **ATS** e clique em **Conectar**
+3. Informe as credenciais de API da ATS
 4. Selecione quais dados sincronizar
 5. Salve e aguarde a primeira sincronização
 
 ### O que é sincronizado
 
 - Vagas abertas → Workspaces na DigAI
-- Candidatos do Gupy → Banco de talentos DigAI
+- Candidatos da ATS → Banco de talentos DigAI
 - Status de aprovação → Atualizado em ambas
 
-> Configure webhooks no Gupy para sincronização em tempo real.
+> Configure webhooks na ATS para sincronização em tempo real.
     `,
   },
   {
@@ -787,7 +787,7 @@ Uma única ação move todos os candidatos que atendem aos parâmetros definidos
 
 **Dentro do Pipeline DigAI** — mais flexibilidade: você move para a próxima etapa ou para outras etapas do fluxo, e pode encadear automações no mesmo movimento (agendamento automático por IA, coleta de documentos).
 
-**Integrado à sua ATS** — a DigAI sempre avança o candidato para a próxima etapa configurada. Funciona com Gupy, Greenhouse, SuccessFactors, PandaPé e Inhire.
+**Integrado à sua ATS** — a DigAI sempre avança o candidato para a próxima etapa configurada. Funciona com Greenhouse, SuccessFactors, PandaPé e Inhire.
 
 ### Antes de automatizar
 
@@ -1240,30 +1240,30 @@ O recrutador pode ajustar limite de convites e data limite direto no painel, sem
   },
   {
     id: "art-24",
-    slug: "integracao-gupy-tutorial-completo",
-    title: "Integração Gupy + DigAI — tutorial completo",
-    summary: "Os dois passos para ativar a integração: configurar a etapa gatilho na Gupy e ativar a triagem na DigAI. Cerca de 15 minutos.",
+    slug: "integracao-ats-tutorial-completo",
+    title: "Integração ATS + DigAI — tutorial completo",
+    summary: "Os dois passos para ativar a integração: configurar a etapa gatilho na ATS e ativar a triagem na DigAI. Cerca de 15 minutos.",
     category: "integracoes",
     contentType: "tutorial",
     difficulty: "intermediate",
     targetPersona: ["rh", "admin"],
-    keywords: ["gupy", "integração", "ats", "entrevista inteligente", "timeline", "api"],
-    tags: ["gupy", "integração", "ats"],
+    keywords: ["integração", "ats", "entrevista inteligente", "timeline", "api"],
+    tags: ["integração", "ats"],
     readTime: 10,
     priority: 1,
     updatedAt: "2026-08-12",
     relatedContent: ["art-25", "art-26"],
     published: true,
     content: `
-## Integração Gupy + DigAI
+## Integração ATS + DigAI
 
-A gestão de vagas que você já conhece na Gupy, com a triagem por IA no WhatsApp que a DigAI oferece. Quando um candidato avança para a etapa de entrevista, a DigAI entra em ação automaticamente — sem exportações e sem logins paralelos.
+A gestão de vagas que você já conhece na sua ATS, com a triagem por IA no WhatsApp que a DigAI oferece. Quando um candidato avança para a etapa de entrevista, a DigAI entra em ação automaticamente — sem exportações e sem logins paralelos.
 
-**O fluxo:** criar a vaga na Gupy → configurar a triagem na DigAI → candidato avança na Gupy → nota e hiperlink retornam na Timeline.
+**O fluxo:** criar a vaga na ATS → configurar a triagem na DigAI → candidato avança na ATS → nota e hiperlink retornam na Timeline.
 
 > A integração vale apenas para **vagas novas**. Não é possível incluí-la em triagens já ativas com candidatos.
 
-## Passo 1 — Ativando a integração na Gupy
+## Passo 1 — Ativando a integração na ATS
 
 Preencha os campos da vaga normalmente. A integração começa em **Definição de Etapas** → role até **Incluir uma etapa**.
 
@@ -1298,12 +1298,12 @@ Não funciona com aspas ao redor, tudo em minúsculas, só a primeira palavra ma
 
 Após publicar a vaga, a DigAI recebe nome e descrição automaticamente via API.
 
-1. **Encontre o Workspace** — menu lateral → *Workspaces*. Toda vaga da Gupy vai para **Integração Gupy - DigAI**
+1. **Encontre o Workspace** — menu lateral → *Workspaces*. Toda vaga da ATS vai para **Integração ATS - DigAI**
 2. **Encontre a vaga** — ela aparece com status *Inativo*, aguardando configuração
 3. **Edite a triagem** — clique na vaga → *Dados Gerais* → configure perguntas, pré-requisitos e critérios (cerca de 10 minutos)
 4. **Etapas de Avaliação** → crie o pipeline → **Salvar e Ativar**
 
-> Mesmo gerindo o processo pela Gupy, crie as Etapas de Avaliação na DigAI: elas desbloqueiam recursos exclusivos como o assistente de IA e o agendamento automático.
+> Mesmo gerindo o processo pela ATS, crie as Etapas de Avaliação na DigAI: elas desbloqueiam recursos exclusivos como o assistente de IA e o agendamento automático.
 
 **Dica:** mova a vaga para o seu workspace de gestão em *Mais Opções → Mover*, para facilitar o acompanhamento.
 
@@ -1313,52 +1313,52 @@ Após publicar a vaga, a DigAI recebe nome e descrição automaticamente via API
 |---|---|
 | Imediato | E-mail de convite disparado |
 | Até 30 minutos | WhatsApp com o link da triagem |
-| Até 10 min após a entrevista | Nota e hiperlink na aba **Timeline** do card na Gupy |
+| Até 10 min após a entrevista | Nota e hiperlink na aba **Timeline** do card na ATS |
 
 ## Problemas comuns
 
-**Não encontro a vaga no workspace da DigAI** — em 99% dos casos o problema é a nomenclatura da etapa na Gupy. Confirme que está exatamente "Entrevista Inteligente".
+**Não encontro a vaga no workspace da DigAI** — em 99% dos casos o problema é a nomenclatura da etapa na ATS. Confirme que está exatamente "Entrevista Inteligente".
 
-**O candidato não recebeu o link** — verifique se a triagem está com status *Ativo* na DigAI. Sem ativação, os disparos não acontecem mesmo com a Gupy correta.
+**O candidato não recebeu o link** — verifique se a triagem está com status *Ativo* na DigAI. Sem ativação, os disparos não acontecem mesmo com a ATS correta.
 
-**A nota não aparece na Gupy** — aguarde até 10 minutos e procure na aba *Timeline*, não na visão principal do card.
+**A nota não aparece na ATS** — aguarde até 10 minutos e procure na aba *Timeline*, não na visão principal do card.
 
-**Posso gerenciar tudo pela Gupy?** — Sim, com limitações. A Gupy recebe apenas nota e hiperlink. Ouvir os áudios, análises de IA em todas as etapas, agendamento por IA, coleta de documentos e background check ficam **exclusivamente na DigAI**. É regra de negócio, não limitação técnica.
+**Posso gerenciar tudo pela ATS?** — Sim, com limitações. A ATS recebe apenas nota e hiperlink. Ouvir os áudios, análises de IA em todas as etapas, agendamento por IA, coleta de documentos e background check ficam **exclusivamente na DigAI**. É regra de negócio, não limitação técnica.
     `,
   },
   {
     id: "art-25",
-    slug: "avaliando-candidatos-gupy",
-    title: "Avaliando candidatos na integração Gupy",
+    slug: "avaliando-candidatos-ats",
+    title: "Avaliando candidatos na integração ATS",
     summary: "Como identificar quem já fez a triagem, acessar a nota pela Timeline e aprofundar a análise dentro da DigAI.",
     category: "integracoes",
     contentType: "tutorial",
     difficulty: "beginner",
     targetPersona: ["rh"],
-    keywords: ["gupy", "avaliar candidatos", "timeline", "tag digai", "nota", "transcrição"],
-    tags: ["gupy", "avaliação", "integração"],
+    keywords: ["ats", "avaliar candidatos", "timeline", "tag digai", "nota", "transcrição"],
+    tags: ["ats", "avaliação", "integração"],
     readTime: 7,
     priority: 2,
     updatedAt: "2026-08-12",
     relatedContent: ["art-24", "art-26"],
     published: true,
     content: `
-## Avaliando candidatos na integração Gupy
+## Avaliando candidatos na integração ATS
 
 Na etapa Entrevista Inteligente convivem candidatos que já fizeram a triagem e candidatos que ainda não fizeram. O que os separa é uma tag.
 
 ### 1. Identificar quem já realizou
 
-Na Gupy, acesse a vaga e clique na aba **Entrevista Int...** para filtrar a lista.
+Na ATS, acesse a vaga e clique na aba **Entrevista Int...** para filtrar a lista.
 
 - **Realizou** — o candidato exibe a tag **DigAI: Realizado** ao lado do nome. Nota e hiperlink já disponíveis na Timeline
 - **Ainda não realizou** — está na etapa, mas sem a tag. Pode não ter recebido o link ou não ter concluído
 
-> **Atenção:** a tag *#Liberado* é gerada pela própria Gupy e não tem relação com a DigAI. A tag que indica triagem concluída é exclusivamente *DigAI: Realizado*.
+> **Atenção:** a tag *#Liberado* é gerada pela própria ATS e não tem relação com a DigAI. A tag que indica triagem concluída é exclusivamente *DigAI: Realizado*.
 
 ### 2. Acessar a nota pela Timeline
 
-Clique no card do candidato e abra a aba **Timeline**. É ali que a DigAI publica o resultado automaticamente, via Public API, junto com os demais eventos da candidatura — não há um campo exclusivo para o resultado na interface da Gupy.
+Clique no card do candidato e abra a aba **Timeline**. É ali que a DigAI publica o resultado automaticamente, via Public API, junto com os demais eventos da candidatura — não há um campo exclusivo para o resultado na interface da ATS.
 
 Localize o evento **"Public API adicionou o comentário"** e expanda. Aparecem dois dados:
 
@@ -1395,20 +1395,20 @@ Cada pergunta recebe uma **Pontuação da IA** individual, com dois recursos:
 
 Expandindo a etapa, aparece a **Análise Detalhada da IA** daquela resposta: o que foi bem respondido, o que ficou superficial, o que poderia ter sido aprofundado.
 
-> Os áudios **não** são enviados para a Gupy — ficam disponíveis apenas dentro da DigAI.
+> Os áudios **não** são enviados para a ATS — ficam disponíveis apenas dentro da DigAI.
     `,
   },
   {
     id: "art-26",
     slug: "templates-de-triagem",
     title: "Usando Templates de triagem na DigAI",
-    summary: "Crie um modelo de entrevista uma vez e vincule a qualquer vaga da Gupy pelo código do template.",
+    summary: "Crie um modelo de entrevista uma vez e vincule a qualquer vaga da ATS pelo código do template.",
     category: "integracoes",
     contentType: "tutorial",
     difficulty: "intermediate",
     targetPersona: ["rh", "admin"],
-    keywords: ["templates", "triagem", "gupy", "código da vaga", "dados internos", "padronização"],
-    tags: ["templates", "gupy", "padronização"],
+    keywords: ["templates", "triagem", "ats", "código da vaga", "dados internos", "padronização"],
+    tags: ["templates", "ats", "padronização"],
     readTime: 7,
     priority: 3,
     updatedAt: "2026-08-12",
@@ -1450,13 +1450,13 @@ Clique em **+ Criar template** no canto superior direito e selecione **Vaga com 
 
 Cada template recebe um **Código único e imutável** (ex.: \`7181\`) — ele não muda mesmo que você edite o template depois. Clique no ícone de cópia ao lado do número.
 
-> Copie antes de sair da tela. Se precisar, cole num bloco de notas antes de abrir a Gupy.
+> Copie antes de sair da tela. Se precisar, cole num bloco de notas antes de abrir a ATS.
 
-### 4. Cole o código na Gupy
+### 4. Cole o código na ATS
 
 Na vaga, menu lateral → **Dados internos** → campo **Código da vaga**.
 
-O campo já vem preenchido com um código padrão da Gupy (ex.: \`0646-9405645\`). **Não apague.** Posicione o cursor ao final, digite **exatamente um traço** — sem espaço antes ou depois — e cole o código do template:
+O campo já vem preenchido com um código padrão da ATS (ex.: \`0646-9405645\`). **Não apague.** Posicione o cursor ao final, digite **exatamente um traço** — sem espaço antes ou depois — e cole o código do template:
 
 \`\`\`
 0646-9405645-7181
@@ -1466,7 +1466,7 @@ Ao receber um candidato pela integração, a DigAI lê o Código da vaga e extra
 
 ### O que esperar
 
-Na Definição de Etapas da Gupy, a **Etapa 2 — Entrevista Inteligente** aparece como "Presencial ou fora da plataforma". Isso é esperado: indica que a avaliação acontece fora da Gupy, conduzida pela DigAI via WhatsApp.
+Na Definição de Etapas da ATS, a **Etapa 2 — Entrevista Inteligente** aparece como "Presencial ou fora da plataforma". Isso é esperado: indica que a avaliação acontece fora da ATS, conduzida pela DigAI via WhatsApp.
 
 A partir daí, candidatos que chegam à etapa recebem o link automaticamente — sem ação adicional do recrutador para cada um.
     `,

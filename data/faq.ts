@@ -88,7 +88,7 @@ export const faqs: FAQItem[] = [
   {
     id: "f12",
     question: "De onde vêm os candidatos da busca global?",
-    answer: "A base de talentos da DigAI inclui candidatos de triagens anteriores, candidatos convidados e importados de integrações (Gupy, Greenhouse, etc.). Quanto mais sua empresa usa a DigAI, mais rica fica a base.",
+    answer: "A base de talentos da DigAI inclui candidatos de triagens anteriores, candidatos convidados e importados de integrações com sua ATS (Greenhouse, etc.). Quanto mais sua empresa usa a DigAI, mais rica fica a base.",
     category: "hunting",
     tags: ["base de talentos", "candidatos", "hunting"],
   },
@@ -97,9 +97,9 @@ export const faqs: FAQItem[] = [
   {
     id: "f13",
     question: "A DigAI se integra com outros ATSs?",
-    answer: "Sim. A DigAI tem integrações nativas com Gupy e Greenhouse. Para outros sistemas, oferecemos integração via API REST e webhooks. Consulte a documentação técnica ou fale com nosso suporte.",
+    answer: "Sim. A DigAI tem integrações nativas com sua ATS e Greenhouse. Para outros sistemas, oferecemos integração via API REST e webhooks. Consulte a documentação técnica ou fale com nosso suporte.",
     category: "integracoes",
-    tags: ["ATS", "integração", "gupy", "greenhouse"],
+    tags: ["ATS", "integração", "greenhouse"],
   },
   {
     id: "f14",

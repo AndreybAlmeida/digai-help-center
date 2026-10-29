@@ -69,8 +69,8 @@ const LEARN: Record<string, [string, string, string]> = {
     "Refinar por skill, região e senioridade",
     "Puxar talentos direto para uma vaga",
   ],
-  "ativando-integracao-gupy": [
-    "Gerar e conectar as credenciais do Gupy",
+  "ativando-integracao-ats": [
+    "Gerar e conectar as credenciais da ATS",
     "Mapear vagas e etapas do funil",
     "Validar o primeiro sync sem duplicar",
   ],
@@ -156,12 +156,12 @@ const LEARN: Record<string, [string, string, string]> = {
     "Configurar convite automático por subetapa",
     "Ler os status de entrega e os indicadores",
   ],
-  "integracao-gupy-tutorial-completo": [
-    "Criar a etapa gatilho na Gupy com o nome exato",
+  "integracao-ats-tutorial-completo": [
+    "Criar a etapa gatilho na ATS com o nome exato",
     "Ativar a triagem no workspace da DigAI",
     "Resolver as falhas mais comuns da integração",
   ],
-  "avaliando-candidatos-gupy": [
+  "avaliando-candidatos-ats": [
     "Identificar a tag DigAI Realizado na lista",
     "Acessar nota e resultado pela aba Timeline",
     "Ler a análise da IA e as respostas por etapa",
@@ -169,7 +169,7 @@ const LEARN: Record<string, [string, string, string]> = {
   "templates-de-triagem": [
     "Criar um template com perguntas geradas por IA",
     "Copiar o código único do template",
-    "Vincular o código nos Dados Internos da Gupy",
+    "Vincular o código nos Dados Internos da ATS",
   ],
   "integracao-pandape": [
     "Criar a etapa na 2ª posição com o nome exato",

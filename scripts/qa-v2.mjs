@@ -98,9 +98,9 @@ console.log("\n── busca e filtro ──");
   await p.keyboard.press("Meta+k");
   ok(await p.evaluate(() => document.activeElement?.id === "q"), "⌘K foca a busca");
 
-  await p.fill("#q", "gupy");
+  await p.fill("#q", "ats");
   await p.waitForTimeout(400);
-  ok((await nCards()) < total && (await nCards()) > 0, `busca "gupy" filtra (${await nCards()} de ${total})`);
+  ok((await nCards()) < total && (await nCards()) > 0, `busca "ats" filtra (${await nCards()} de ${total})`);
   ok(await p.$$eval(".hero", (e) => e.length === 0), "busca esconde o hero");
   ok(await p.$$eval(".shortcuts", (e) => e.length === 0), "busca esconde atalhos/categorias/ANA");
   ok((await p.textContent("h2"))?.includes("resultado"), "cabeçalho vira 'N resultados para …'");
@@ -113,7 +113,7 @@ console.log("\n── busca e filtro ──");
 
   // chip + busca por AND -> vazio
   await p.click('.chip:has-text("API & Técnico")');
-  await p.fill("#q", "gupy");
+  await p.fill("#q", "ats");
   await p.waitForTimeout(400);
   ok(await p.$(".empty") !== null, "chip + busca combinam por AND e chegam ao estado vazio");
 

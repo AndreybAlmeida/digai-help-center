@@ -217,7 +217,7 @@ export const knowledgeSeed: KnowledgeItem[] = [
     id: "ki-f12",
     pergunta: "De onde vêm os candidatos da busca global?",
     resposta:
-      "A base inclui candidatos de triagens anteriores, convidados e importados via integrações (Gupy, Greenhouse, etc.). Quanto mais sua empresa usa a DigAI, mais rica fica a base.",
+      "A base inclui candidatos de triagens anteriores, convidados e importados via integrações com sua ATS (Greenhouse, etc.). Quanto mais sua empresa usa a DigAI, mais rica fica a base.",
     categoria: "hunting",
     palavrasChave: ["base de talentos", "candidatos", "hunting", "importar"],
     tipo: "faq",
@@ -243,9 +243,9 @@ export const knowledgeSeed: KnowledgeItem[] = [
     id: "ki-f13",
     pergunta: "A DigAI se integra com outros ATSs?",
     resposta:
-      "Sim. A DigAI tem integrações nativas com **Gupy** e **Greenhouse**. Para outros sistemas, oferecemos integração via API REST e webhooks.",
+      "Sim. A DigAI tem integrações nativas com sua **ATS** e **Greenhouse**. Para outros sistemas, oferecemos integração via API REST e webhooks.",
     categoria: "integracoes",
-    palavrasChave: ["ATS", "integração", "gupy", "greenhouse", "api"],
+    palavrasChave: ["ATS", "integração", "greenhouse", "api"],
     tipo: "faq",
     nivel: "intermediario",
     updatedAt: "2026-03-18",

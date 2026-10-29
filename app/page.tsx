@@ -29,7 +29,7 @@ const ACOES_RAPIDAS = [
   { slug: "como-criar-triagem", label: "Configurar triagem com IA" },
   { slug: "como-filtrar-avaliar-candidatos", label: "Filtrar e avaliar candidatos" },
   { slug: "job-slot-linkedin", label: "Publicar vaga no LinkedIn" },
-  { slug: "ativando-integracao-gupy", label: "Integrar com o Gupy" },
+  { slug: "ativando-integracao-ats", label: "Integrar com sua ATS" },
   { slug: "api-digai-introducao", label: "Começar com a API" },
 ];
 

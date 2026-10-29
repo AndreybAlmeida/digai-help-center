@@ -108,9 +108,12 @@ export async function findRelevantContextHybrid(query: string, k = 6): Promise<C
 
   for (const doc of docResults) {
     const page = doc.page_number ? `, p.${doc.page_number}` : "";
+    // O nome do arquivo original no banco ainda pode conter "Gupy" (PDF
+    // enviado antes da remoção de menções) — nunca repassar isso ao modelo.
+    const displayName = doc.filename.replace(/gupy/gi, "ATS");
     results.push({
       source: "doc",
-      label: `[DOC: ${doc.filename}${page}]`,
+      label: `[DOC: ${displayName}${page}]`,
       content: doc.content,
     });
   }

@@ -32,7 +32,7 @@ export const categories: Category[] = [
   {
     slug: "integracoes",
     label: "Integrações",
-    description: "Conecte Gupy, Greenhouse, LinkedIn, WhatsApp e outras ferramentas ao seu stack.",
+    description: "Conecte sua ATS, Greenhouse, LinkedIn, WhatsApp e outras ferramentas ao seu stack.",
     icon: "Plug",
     color: "teal",
   },
